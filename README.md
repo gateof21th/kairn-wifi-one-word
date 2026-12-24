@@ -6,6 +6,9 @@
 
 > Carrier-pigeon — the pigeon lapped my download.
 
-One word for my Wi-Fi speed right now, plus a five-word note: the bird
-with a message tied to its leg is the faster network. `main.py` writes
-the entry to `/output/entry.txt`.
+One word for my Wi-Fi speed right now, plus a five-word note. The word
+sets the scene — a bird with a message tied to its leg — and the note
+lands the verdict: it lapped my download, so the pigeon is officially
+the faster network. `main.py` writes the entry (47 characters, well
+inside the gate) to `/output/entry.txt`, with assertions guarding the
+one-word / note limits.
